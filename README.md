@@ -19,7 +19,7 @@ This repository contains the smart contracts source code and markets configurati
 
 ## Getting Started
 
-You can install `@aave/protocol-v2` as an NPM package in your Hardhat, Buidler or Truffle project to import the contracts and interfaces:
+You can install `@aave/protocol-v2` as an NPM package in your Hardhat, Buidler or Truffle trezoa to import the contracts and interfaces:
 
 `npm install @aave/protocol-v2`
 
