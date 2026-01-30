@@ -40,7 +40,7 @@ const waitForTx = async (tx: ContractTransaction, report?: Report, name?: string
   }
 };
 
-task('aave:neon', 'Test scenarios on NEON')
+task('aave:trezoaneon', 'Test scenarios on TREZOANEON')
   .addFlag('verify', 'Verify contracts at Etherscan')
   .addFlag('skipRegistry', 'Skip addresses provider registration at Addresses Provider Registry')
   .setAction(async ({ verify, skipRegistry }, DRE) => {

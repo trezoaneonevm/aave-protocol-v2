@@ -13,9 +13,9 @@
  -/:             :/-  -/:             :/.     ://:         `/////////////-
 ```
 
-# Aave Protocol v2 on NEON
+# Aave Protocol v2 on TREZOANEON
 
-This repository contains the smart contracts source code and markets configuration for Aave Protocol V2 for NEON platform. The repository uses Docker Compose and Hardhat as development enviroment for compilation, testing and deployment tasks.
+This repository contains the smart contracts source code and markets configuration for Aave Protocol V2 for TREZOANEON platform. The repository uses Docker Compose and Hardhat as development enviroment for compilation, testing and deployment tasks.
 
 ## Getting Started
 
@@ -26,7 +26,7 @@ You can install `@aave/protocol-v2` as an NPM package in your Hardhat, Buidler o
 Import at Solidity files:
 
 ```
-import {ILendingPool} from "@aave/protocol-v2/contracts/interfaces/ILendingPool.sol";
+import {ILendingPool} from "@aave/protocol-v2/contracts/interfaces/ILendingPool.trz";
 
 contract Misc {
 
@@ -42,7 +42,7 @@ The JSON artifacts with the ABI and Bytecode are also included into the bundled 
 Import JSON file via Node JS `require`:
 
 ```
-const LendingPoolV2Artifact = require('@aave/protocol-v2/artifacts/contracts/protocol/lendingpool/LendingPool.sol/LendingPool.json');
+const LendingPoolV2Artifact = require('@aave/protocol-v2/artifacts/contracts/protocol/lendingpool/LendingPool.trz/LendingPool.json');
 
 // Log the ABI into console
 console.log(LendingPoolV2Artifact.abi)
@@ -121,17 +121,17 @@ You can deploy Aave Protocol v2 in a forked Mainnet chain using Hardhat built-in
 docker-compose run contracts-env npm run aave:fork:main
 ```
 
-### Deploy Aave into a NEON via console
+### Deploy Aave into a TREZOANEON via console
 
-You can deploy Aave into the Hardhat console running through NEON, to interact with the protocol inside NEON or for testing purposes.
+You can deploy Aave into the Hardhat console running through TREZOANEON, to interact with the protocol inside TREZOANEON or for testing purposes.
 
-Run NEON:
+Run TREZOANEON:
 
 ```
-sudo NEON_EVM_COMMIT=v0.8.3 FAUCET_COMMIT=latest REVISION=v0.9.1 docker-compose -f docker-compose.neon.yml up -d
+sudo NEON_EVM_COMMIT=v0.8.3 FAUCET_COMMIT=latest REVISION=v0.9.1 docker-compose -f docker-compose.trezoaneon.yml up -d
 ```
 
-Run the deploy and test task in NEON:
+Run the deploy and test task in TREZOANEON:
 
 ```
 docker-compose run contracts-env npm run neonlabs:deploy

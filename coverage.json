@@ -1,5 +1,5 @@
 {
-  "contracts/configuration/LendingPoolAddressesProvider.sol": {
+  "contracts/configuration/LendingPoolAddressesProvider.trz": {
     "l": {
       "38": 9,
       "46": 1,
@@ -29,7 +29,7 @@
       "136": 2,
       "138": 0
     },
-    "path": "/src/contracts/configuration/LendingPoolAddressesProvider.sol",
+    "path": "/src/contracts/configuration/LendingPoolAddressesProvider.trz",
     "s": {
       "1": 9,
       "2": 1,
@@ -182,7 +182,7 @@
       }
     }
   },
-  "contracts/configuration/LendingPoolAddressesProviderRegistry.sol": {
+  "contracts/configuration/LendingPoolAddressesProviderRegistry.trz": {
     "l": {
       "31": 1,
       "39": 3,
@@ -202,7 +202,7 @@
       "79": 0,
       "83": 2
     },
-    "path": "/src/contracts/configuration/LendingPoolAddressesProviderRegistry.sol",
+    "path": "/src/contracts/configuration/LendingPoolAddressesProviderRegistry.trz",
     "s": {
       "1": 1,
       "2": 3,
@@ -297,9 +297,9 @@
       }
     }
   },
-  "contracts/flashloan/base/FlashLoanReceiverBase.sol": {
+  "contracts/flashloan/base/FlashLoanReceiverBase.trz": {
     "l": {"18": 3},
-    "path": "/src/contracts/flashloan/base/FlashLoanReceiverBase.sol",
+    "path": "/src/contracts/flashloan/base/FlashLoanReceiverBase.trz",
     "s": {"1": 3},
     "b": {},
     "f": {"1": 3},
@@ -313,9 +313,9 @@
     "statementMap": {"1": {"start": {"line": 18, "column": 4}, "end": {"line": 18, "column": 32}}},
     "branchMap": {}
   },
-  "contracts/flashloan/interfaces/IFlashLoanReceiver.sol": {
+  "contracts/flashloan/interfaces/IFlashLoanReceiver.trz": {
     "l": {},
-    "path": "/src/contracts/flashloan/interfaces/IFlashLoanReceiver.sol",
+    "path": "/src/contracts/flashloan/interfaces/IFlashLoanReceiver.trz",
     "s": {},
     "b": {},
     "f": {},
@@ -323,7 +323,7 @@
     "statementMap": {},
     "branchMap": {}
   },
-  "contracts/lendingpool/DefaultReserveInterestRateStrategy.sol": {
+  "contracts/lendingpool/DefaultReserveInterestRateStrategy.trz": {
     "l": {
       "62": 51,
       "63": 51,
@@ -359,7 +359,7 @@
       "210": 86,
       "214": 86
     },
-    "path": "/src/contracts/lendingpool/DefaultReserveInterestRateStrategy.sol",
+    "path": "/src/contracts/lendingpool/DefaultReserveInterestRateStrategy.trz",
     "s": {
       "1": 51,
       "2": 51,
@@ -500,7 +500,7 @@
       }
     }
   },
-  "contracts/lendingpool/LendingPool.sol": {
+  "contracts/lendingpool/LendingPool.trz": {
     "l": {
       "55": 118,
       "68": 300,
@@ -704,7 +704,7 @@
       "1021": 13,
       "1029": 0
     },
-    "path": "/src/contracts/lendingpool/LendingPool.sol",
+    "path": "/src/contracts/lendingpool/LendingPool.trz",
     "s": {
       "1": 118,
       "2": 300,
@@ -1565,7 +1565,7 @@
       }
     }
   },
-  "contracts/lendingpool/LendingPoolCollateralManager.sol": {
+  "contracts/lendingpool/LendingPoolCollateralManager.trz": {
     "l": {
       "127": 0,
       "146": 10,
@@ -1676,7 +1676,7 @@
       "596": 15,
       "598": 18
     },
-    "path": "/src/contracts/lendingpool/LendingPoolCollateralManager.sol",
+    "path": "/src/contracts/lendingpool/LendingPoolCollateralManager.trz",
     "s": {
       "1": 0,
       "2": 10,
@@ -2074,7 +2074,7 @@
       }
     }
   },
-  "contracts/lendingpool/LendingPoolConfigurator.sol": {
+  "contracts/lendingpool/LendingPoolConfigurator.trz": {
     "l": {
       "187": 124,
       "188": 105,
@@ -2177,7 +2177,7 @@
       "594": 3,
       "602": 26
     },
-    "path": "/src/contracts/lendingpool/LendingPoolConfigurator.sol",
+    "path": "/src/contracts/lendingpool/LendingPoolConfigurator.trz",
     "s": {
       "1": 124,
       "2": 1,
@@ -2560,9 +2560,9 @@
       }
     }
   },
-  "contracts/lendingpool/LendingPoolStorage.sol": {
+  "contracts/lendingpool/LendingPoolStorage.trz": {
     "l": {"30": 0, "37": 0},
-    "path": "/src/contracts/lendingpool/LendingPoolStorage.sol",
+    "path": "/src/contracts/lendingpool/LendingPoolStorage.trz",
     "s": {"1": 0, "2": 0},
     "b": {},
     "f": {"1": 0, "2": 0},
@@ -2584,7 +2584,7 @@
     },
     "branchMap": {}
   },
-  "contracts/libraries/configuration/ReserveConfiguration.sol": {
+  "contracts/libraries/configuration/ReserveConfiguration.trz": {
     "l": {
       "46": 1,
       "55": 570,
@@ -2609,7 +2609,7 @@
       "258": 209,
       "260": 209
     },
-    "path": "/src/contracts/libraries/configuration/ReserveConfiguration.sol",
+    "path": "/src/contracts/libraries/configuration/ReserveConfiguration.trz",
     "s": {
       "1": 1,
       "2": 570,
@@ -2785,9 +2785,9 @@
     },
     "branchMap": {}
   },
-  "contracts/libraries/configuration/UserConfiguration.sol": {
+  "contracts/libraries/configuration/UserConfiguration.trz": {
     "l": {"31": 49, "47": 121, "63": 1853, "77": 235, "91": 550, "100": 33, "109": 119},
-    "path": "/src/contracts/libraries/configuration/UserConfiguration.sol",
+    "path": "/src/contracts/libraries/configuration/UserConfiguration.trz",
     "s": {"1": 49, "2": 121, "3": 1853, "4": 235, "5": 550, "6": 33, "7": 119},
     "b": {},
     "f": {"1": 49, "2": 121, "3": 1853, "4": 235, "5": 550, "6": 33, "7": 119},
@@ -2839,9 +2839,9 @@
     },
     "branchMap": {}
   },
-  "contracts/libraries/helpers/Errors.sol": {
+  "contracts/libraries/helpers/Errors.trz": {
     "l": {},
-    "path": "/src/contracts/libraries/helpers/Errors.sol",
+    "path": "/src/contracts/libraries/helpers/Errors.trz",
     "s": {},
     "b": {},
     "f": {},
@@ -2849,9 +2849,9 @@
     "statementMap": {},
     "branchMap": {}
   },
-  "contracts/libraries/helpers/Helpers.sol": {
+  "contracts/libraries/helpers/Helpers.trz": {
     "l": {"24": 395},
-    "path": "/src/contracts/libraries/helpers/Helpers.sol",
+    "path": "/src/contracts/libraries/helpers/Helpers.trz",
     "s": {"1": 395},
     "b": {},
     "f": {"1": 395},
@@ -2865,7 +2865,7 @@
     "statementMap": {"1": {"start": {"line": 24, "column": 4}, "end": {"line": 24, "column": 653}}},
     "branchMap": {}
   },
-  "contracts/libraries/logic/GenericLogic.sol": {
+  "contracts/libraries/logic/GenericLogic.trz": {
     "l": {
       "65": 33,
       "69": 27,
@@ -2916,7 +2916,7 @@
       "277": 10,
       "278": 10
     },
-    "path": "/src/contracts/libraries/logic/GenericLogic.sol",
+    "path": "/src/contracts/libraries/logic/GenericLogic.trz",
     "s": {
       "1": 33,
       "2": 27,
@@ -3135,7 +3135,7 @@
       }
     }
   },
-  "contracts/libraries/logic/ReserveLogic.sol": {
+  "contracts/libraries/logic/ReserveLogic.trz": {
     "l": {
       "85": 648,
       "88": 648,
@@ -3210,7 +3210,7 @@
       "406": 239,
       "407": 239
     },
-    "path": "/src/contracts/libraries/logic/ReserveLogic.sol",
+    "path": "/src/contracts/libraries/logic/ReserveLogic.trz",
     "s": {
       "1": 648,
       "2": 648,
@@ -3547,7 +3547,7 @@
       }
     }
   },
-  "contracts/libraries/logic/ValidationLogic.sol": {
+  "contracts/libraries/logic/ValidationLogic.trz": {
     "l": {
       "38": 104,
       "40": 104,
@@ -3621,7 +3621,7 @@
       "465": 1,
       "471": 5
     },
-    "path": "/src/contracts/libraries/logic/ValidationLogic.sol",
+    "path": "/src/contracts/libraries/logic/ValidationLogic.trz",
     "s": {
       "1": 104,
       "2": 104,
@@ -4233,7 +4233,7 @@
       }
     }
   },
-  "contracts/libraries/math/MathUtils.sol": {
+  "contracts/libraries/math/MathUtils.trz": {
     "l": {
       "26": 347,
       "28": 347,
@@ -4250,7 +4250,7 @@
       "68": 556,
       "70": 556
     },
-    "path": "/src/contracts/libraries/math/MathUtils.sol",
+    "path": "/src/contracts/libraries/math/MathUtils.trz",
     "s": {
       "1": 347,
       "2": 347,
@@ -4308,7 +4308,7 @@
       }
     }
   },
-  "contracts/libraries/math/PercentageMath.sol": {
+  "contracts/libraries/math/PercentageMath.trz": {
     "l": {
       "25": 343,
       "26": 148,
@@ -4325,7 +4325,7 @@
       "56": 58,
       "58": 58
     },
-    "path": "/src/contracts/libraries/math/PercentageMath.sol",
+    "path": "/src/contracts/libraries/math/PercentageMath.trz",
     "s": {
       "1": 343,
       "2": 148,
@@ -4423,7 +4423,7 @@
       }
     }
   },
-  "contracts/libraries/math/SafeMath.sol": {
+  "contracts/libraries/math/SafeMath.trz": {
     "l": {
       "28": 450,
       "29": 450,
@@ -4445,7 +4445,7 @@
       "160": 0,
       "161": 0
     },
-    "path": "/src/contracts/libraries/math/SafeMath.sol",
+    "path": "/src/contracts/libraries/math/SafeMath.trz",
     "s": {
       "1": 450,
       "2": 450,
@@ -4583,7 +4583,7 @@
       }
     }
   },
-  "contracts/libraries/math/WadRayMath.sol": {
+  "contracts/libraries/math/WadRayMath.trz": {
     "l": {
       "25": 1056,
       "33": 0,
@@ -4625,7 +4625,7 @@
       "158": 1134,
       "159": 1134
     },
-    "path": "/src/contracts/libraries/math/WadRayMath.sol",
+    "path": "/src/contracts/libraries/math/WadRayMath.trz",
     "s": {
       "1": 1056,
       "2": 0,
@@ -4903,9 +4903,9 @@
       }
     }
   },
-  "contracts/libraries/openzeppelin-upgradeability/AdminUpgradeabilityProxy.sol": {
+  "contracts/libraries/openzeppelin-upgradeability/AdminUpgradeabilityProxy.trz": {
     "l": {"26": 0, "27": 0, "34": 0},
-    "path": "/src/contracts/libraries/openzeppelin-upgradeability/AdminUpgradeabilityProxy.sol",
+    "path": "/src/contracts/libraries/openzeppelin-upgradeability/AdminUpgradeabilityProxy.trz",
     "s": {"1": 0, "2": 0, "3": 0},
     "b": {"1": [0, 0]},
     "f": {"1": 0, "2": 0},
@@ -4937,7 +4937,7 @@
       }
     }
   },
-  "contracts/libraries/openzeppelin-upgradeability/BaseAdminUpgradeabilityProxy.sol": {
+  "contracts/libraries/openzeppelin-upgradeability/BaseAdminUpgradeabilityProxy.trz": {
     "l": {
       "35": 3,
       "36": 3,
@@ -4958,7 +4958,7 @@
       "122": 9899,
       "123": 9899
     },
-    "path": "/src/contracts/libraries/openzeppelin-upgradeability/BaseAdminUpgradeabilityProxy.sol",
+    "path": "/src/contracts/libraries/openzeppelin-upgradeability/BaseAdminUpgradeabilityProxy.trz",
     "s": {
       "1": 3,
       "2": 0,
@@ -5077,9 +5077,9 @@
       }
     }
   },
-  "contracts/libraries/openzeppelin-upgradeability/BaseUpgradeabilityProxy.sol": {
+  "contracts/libraries/openzeppelin-upgradeability/BaseUpgradeabilityProxy.trz": {
     "l": {"32": 10005, "34": 10005, "44": 3, "45": 3, "53": 56, "58": 56, "61": 56},
-    "path": "/src/contracts/libraries/openzeppelin-upgradeability/BaseUpgradeabilityProxy.sol",
+    "path": "/src/contracts/libraries/openzeppelin-upgradeability/BaseUpgradeabilityProxy.trz",
     "s": {"1": 10005, "2": 3, "3": 3, "4": 56, "5": 56},
     "b": {"1": [56, 0]},
     "f": {"1": 10005, "2": 3, "3": 56},
@@ -5118,7 +5118,7 @@
       }
     }
   },
-  "contracts/libraries/openzeppelin-upgradeability/Initializable.sol": {
+  "contracts/libraries/openzeppelin-upgradeability/Initializable.trz": {
     "l": {
       "31": 0,
       "36": 0,
@@ -5132,7 +5132,7 @@
       "58": 0,
       "61": 0
     },
-    "path": "/src/contracts/libraries/openzeppelin-upgradeability/Initializable.sol",
+    "path": "/src/contracts/libraries/openzeppelin-upgradeability/Initializable.trz",
     "s": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0, "8": 0, "9": 0},
     "b": {"1": [0, 0], "2": [0, 0], "3": [0, 0]},
     "f": {"1": 0, "2": 0},
@@ -5186,9 +5186,9 @@
       }
     }
   },
-  "contracts/libraries/openzeppelin-upgradeability/InitializableAdminUpgradeabilityProxy.sol": {
+  "contracts/libraries/openzeppelin-upgradeability/InitializableAdminUpgradeabilityProxy.trz": {
     "l": {"30": 53, "31": 53, "32": 53, "33": 53, "40": 9899},
-    "path": "/src/contracts/libraries/openzeppelin-upgradeability/InitializableAdminUpgradeabilityProxy.sol",
+    "path": "/src/contracts/libraries/openzeppelin-upgradeability/InitializableAdminUpgradeabilityProxy.trz",
     "s": {"1": 53, "2": 53, "3": 53, "4": 53, "5": 9899},
     "b": {"1": [53, 0], "2": [53, 0]},
     "f": {"1": 53, "2": 9899},
@@ -5230,9 +5230,9 @@
       }
     }
   },
-  "contracts/libraries/openzeppelin-upgradeability/InitializableUpgradeabilityProxy.sol": {
+  "contracts/libraries/openzeppelin-upgradeability/InitializableUpgradeabilityProxy.trz": {
     "l": {"21": 53, "22": 53, "23": 53, "24": 53, "25": 53, "26": 53},
-    "path": "/src/contracts/libraries/openzeppelin-upgradeability/InitializableUpgradeabilityProxy.sol",
+    "path": "/src/contracts/libraries/openzeppelin-upgradeability/InitializableUpgradeabilityProxy.trz",
     "s": {"1": 53, "2": 53, "3": 53, "4": 53, "5": 53, "6": 53},
     "b": {"1": [53, 0], "2": [53, 0], "3": [53, 0], "4": [53, 0]},
     "f": {"1": 53},
@@ -5286,9 +5286,9 @@
       }
     }
   },
-  "contracts/libraries/openzeppelin-upgradeability/Proxy.sol": {
+  "contracts/libraries/openzeppelin-upgradeability/Proxy.trz": {
     "l": {"17": 9899, "33": 9899, "69": 9899, "70": 9899},
-    "path": "/src/contracts/libraries/openzeppelin-upgradeability/Proxy.sol",
+    "path": "/src/contracts/libraries/openzeppelin-upgradeability/Proxy.trz",
     "s": {"1": 9899, "2": 9899, "3": 9899},
     "b": {},
     "f": {"1": 9899, "2": 9899, "3": 9899, "4": 9899},
@@ -5321,9 +5321,9 @@
     },
     "branchMap": {}
   },
-  "contracts/libraries/openzeppelin-upgradeability/UpgradeabilityProxy.sol": {
+  "contracts/libraries/openzeppelin-upgradeability/UpgradeabilityProxy.trz": {
     "l": {"21": 0, "22": 0, "23": 0, "24": 0, "25": 0},
-    "path": "/src/contracts/libraries/openzeppelin-upgradeability/UpgradeabilityProxy.sol",
+    "path": "/src/contracts/libraries/openzeppelin-upgradeability/UpgradeabilityProxy.trz",
     "s": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0},
     "b": {"1": [0, 0], "2": [0, 0], "3": [0, 0]},
     "f": {"1": 0},
@@ -5368,7 +5368,7 @@
       }
     }
   },
-  "contracts/libraries/openzeppelin-upgradeability/VersionedInitializable.sol": {
+  "contracts/libraries/openzeppelin-upgradeability/VersionedInitializable.trz": {
     "l": {
       "33": 56,
       "34": 56,
@@ -5383,7 +5383,7 @@
       "65": 56,
       "68": 56
     },
-    "path": "/src/contracts/libraries/openzeppelin-upgradeability/VersionedInitializable.sol",
+    "path": "/src/contracts/libraries/openzeppelin-upgradeability/VersionedInitializable.trz",
     "s": {
       "1": 56,
       "2": 56,
@@ -5449,7 +5449,7 @@
       }
     }
   },
-  "contracts/misc/AaveProtocolDataProvider.sol": {
+  "contracts/misc/AaveProtocolDataProvider.trz": {
     "l": {
       "18": 3,
       "22": 1,
@@ -5466,7 +5466,7 @@
       "42": 34,
       "47": 2
     },
-    "path": "/src/contracts/misc/AaveProtocolDataProvider.sol",
+    "path": "/src/contracts/misc/AaveProtocolDataProvider.trz",
     "s": {
       "1": 3,
       "2": 1,
@@ -5520,9 +5520,9 @@
     },
     "branchMap": {}
   },
-  "contracts/misc/Address.sol": {
+  "contracts/misc/Address.trz": {
     "l": {"29": 99, "30": 99, "32": 99, "35": 99, "55": 0, "58": 0, "59": 0},
-    "path": "/src/contracts/misc/Address.sol",
+    "path": "/src/contracts/misc/Address.trz",
     "s": {"1": 99, "2": 99, "3": 99, "4": 0, "5": 0, "6": 0},
     "b": {"1": [0, 0], "2": [0, 0]},
     "f": {"1": 99, "2": 0},
@@ -5565,7 +5565,7 @@
       }
     }
   },
-  "contracts/misc/AaveOracle.sol": {
+  "contracts/misc/AaveOracle.trz": {
     "l": {
       "37": 3,
       "38": 3,
@@ -5591,7 +5591,7 @@
       "107": 0,
       "113": 0
     },
-    "path": "/src/contracts/misc/AaveOracle.sol",
+    "path": "/src/contracts/misc/AaveOracle.trz",
     "s": {
       "1": 3,
       "2": 3,
@@ -5718,9 +5718,9 @@
       }
     }
   },
-  "contracts/misc/Context.sol": {
+  "contracts/misc/Context.trz": {
     "l": {"16": 4, "20": 0, "21": 0},
-    "path": "/src/contracts/misc/Context.sol",
+    "path": "/src/contracts/misc/Context.trz",
     "s": {"1": 4, "2": 0},
     "b": {},
     "f": {"1": 4, "2": 0},
@@ -5742,9 +5742,9 @@
     },
     "branchMap": {}
   },
-  "contracts/misc/IERC20DetailedBytes.sol": {
+  "contracts/misc/IERC20DetailedBytes.trz": {
     "l": {},
-    "path": "/src/contracts/misc/IERC20DetailedBytes.sol",
+    "path": "/src/contracts/misc/IERC20DetailedBytes.trz",
     "s": {},
     "b": {},
     "f": {},
@@ -5752,9 +5752,9 @@
     "statementMap": {},
     "branchMap": {}
   },
-  "contracts/misc/SafeERC20.sol": {
+  "contracts/misc/SafeERC20.trz": {
     "l": {"27": 99, "36": 0, "44": 0, "48": 0, "52": 99, "55": 99, "56": 99, "58": 97, "61": 97},
-    "path": "/src/contracts/misc/SafeERC20.sol",
+    "path": "/src/contracts/misc/SafeERC20.trz",
     "s": {"1": 99, "2": 0, "3": 0, "4": 0, "5": 99, "6": 99, "7": 99, "8": 97, "9": 97},
     "b": {"1": [0, 0], "2": [99, 0], "3": [97, 2], "4": [97, 0], "5": [97, 0]},
     "f": {"1": 99, "2": 0, "3": 0, "4": 99},
@@ -5834,7 +5834,7 @@
       }
     }
   },
-  "contracts/misc/WalletBalanceProvider.sol": {
+  "contracts/misc/WalletBalanceProvider.trz": {
     "l": {
       "26": 3,
       "34": 0,
@@ -5860,7 +5860,7 @@
       "100": 0,
       "103": 0
     },
-    "path": "/src/contracts/misc/WalletBalanceProvider.sol",
+    "path": "/src/contracts/misc/WalletBalanceProvider.trz",
     "s": {
       "1": 3,
       "2": 0,
@@ -5966,7 +5966,7 @@
       }
     }
   },
-  "contracts/tokenization/AToken.sol": {
+  "contracts/tokenization/AToken.trz": {
     "l": {
       "45": 211,
       "46": 207,
@@ -6017,7 +6017,7 @@
       "320": 4,
       "327": 0
     },
-    "path": "/src/contracts/tokenization/AToken.sol",
+    "path": "/src/contracts/tokenization/AToken.trz",
     "s": {
       "1": 211,
       "2": 54,
@@ -6292,7 +6292,7 @@
       }
     }
   },
-  "contracts/tokenization/base/DebtTokenBase.sol": {
+  "contracts/tokenization/base/DebtTokenBase.trz": {
     "l": {
       "29": 99,
       "30": 95,
@@ -6322,7 +6322,7 @@
       "125": 0,
       "126": 0
     },
-    "path": "/src/contracts/tokenization/base/DebtTokenBase.sol",
+    "path": "/src/contracts/tokenization/base/DebtTokenBase.trz",
     "s": {
       "1": 99,
       "2": 108,
@@ -6418,7 +6418,7 @@
       }
     }
   },
-  "contracts/tokenization/IncentivizedERC20.sol": {
+  "contracts/tokenization/IncentivizedERC20.trz": {
     "l": {
       "34": 162,
       "35": 162,
@@ -6479,7 +6479,7 @@
       "241": 54,
       "245": 54
     },
-    "path": "/src/contracts/tokenization/IncentivizedERC20.sol",
+    "path": "/src/contracts/tokenization/IncentivizedERC20.trz",
     "s": {
       "1": 162,
       "2": 162,
@@ -6819,9 +6819,9 @@
       }
     }
   },
-  "contracts/tokenization/interfaces/IAToken.sol": {
+  "contracts/tokenization/interfaces/IAToken.trz": {
     "l": {},
-    "path": "/src/contracts/tokenization/interfaces/IAToken.sol",
+    "path": "/src/contracts/tokenization/interfaces/IAToken.trz",
     "s": {},
     "b": {},
     "f": {},
@@ -6829,9 +6829,9 @@
     "statementMap": {},
     "branchMap": {}
   },
-  "contracts/tokenization/interfaces/IScaledBalanceToken.sol": {
+  "contracts/tokenization/interfaces/IScaledBalanceToken.trz": {
     "l": {},
-    "path": "/src/contracts/tokenization/interfaces/IScaledBalanceToken.sol",
+    "path": "/src/contracts/tokenization/interfaces/IScaledBalanceToken.trz",
     "s": {},
     "b": {},
     "f": {},
@@ -6839,9 +6839,9 @@
     "statementMap": {},
     "branchMap": {}
   },
-  "contracts/tokenization/interfaces/IStableDebtToken.sol": {
+  "contracts/tokenization/interfaces/IStableDebtToken.trz": {
     "l": {},
-    "path": "/src/contracts/tokenization/interfaces/IStableDebtToken.sol",
+    "path": "/src/contracts/tokenization/interfaces/IStableDebtToken.trz",
     "s": {},
     "b": {},
     "f": {},
@@ -6849,9 +6849,9 @@
     "statementMap": {},
     "branchMap": {}
   },
-  "contracts/tokenization/interfaces/IVariableDebtToken.sol": {
+  "contracts/tokenization/interfaces/IVariableDebtToken.trz": {
     "l": {},
-    "path": "/src/contracts/tokenization/interfaces/IVariableDebtToken.sol",
+    "path": "/src/contracts/tokenization/interfaces/IVariableDebtToken.trz",
     "s": {},
     "b": {},
     "f": {},
@@ -6859,7 +6859,7 @@
     "statementMap": {},
     "branchMap": {}
   },
-  "contracts/tokenization/StableDebtToken.sol": {
+  "contracts/tokenization/StableDebtToken.trz": {
     "l": {
       "39": 17,
       "47": 363,
@@ -6928,7 +6928,7 @@
       "325": 17,
       "326": 0
     },
-    "path": "/src/contracts/tokenization/StableDebtToken.sol",
+    "path": "/src/contracts/tokenization/StableDebtToken.trz",
     "s": {
       "1": 17,
       "2": 363,
@@ -7257,7 +7257,7 @@
       }
     }
   },
-  "contracts/tokenization/VariableDebtToken.sol": {
+  "contracts/tokenization/VariableDebtToken.trz": {
     "l": {
       "34": 17,
       "42": 460,
@@ -7275,7 +7275,7 @@
       "106": 331,
       "116": 0
     },
-    "path": "/src/contracts/tokenization/VariableDebtToken.sol",
+    "path": "/src/contracts/tokenization/VariableDebtToken.trz",
     "s": {
       "1": 17,
       "2": 460,

@@ -11,7 +11,7 @@ import AaveConfig from '../markets/aave';
 import MaticConfig from '../markets/matic';
 import AvalancheConfig from '../markets/avalanche';
 import AmmConfig from '../markets/amm';
-import NeonConfig from '../markets/neon';
+import NeonConfig from '../markets/trezoaneon';
 
 import { CommonsConfig } from '../markets/aave/commons';
 import { DRE, filterMapBy } from './misc-utils';
@@ -25,7 +25,7 @@ export enum ConfigNames {
   Matic = 'Matic',
   Amm = 'Amm',
   Avalanche = 'Avalanche',
-  Neon = 'Neon',
+  Trezoaneon = 'Trezoaneon',
 }
 
 export const loadPoolConfig = (configName: ConfigNames): PoolConfiguration => {
@@ -38,7 +38,7 @@ export const loadPoolConfig = (configName: ConfigNames): PoolConfiguration => {
       return AmmConfig;
     case ConfigNames.Avalanche:
       return AvalancheConfig;
-    case ConfigNames.Neon:
+    case ConfigNames.Trezoaneon:
       return NeonConfig;
     case ConfigNames.Commons:
       return CommonsConfig;
@@ -70,7 +70,7 @@ export const getReservesConfigByPool = (pool: AavePools): iMultiPoolsAssets<IRes
       [AavePools.avalanche]: {
         ...AvalancheConfig.ReservesConfig,
       },
-      [AavePools.neon]: {
+      [AavePools.trezoaneon]: {
         ...NeonConfig.ReservesConfig,
       },
     },

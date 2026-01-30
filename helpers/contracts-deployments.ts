@@ -238,7 +238,7 @@ export const deployAaveLibraries = async (
   //  2. LIB_PLACEHOLDER = `__$${PLACEHOLDER}$__`
   // or grab placeholdes from LendingPoolLibraryAddresses at Typechain generation.
   //
-  // libPath example: contracts/libraries/logic/GenericLogic.sol
+  // libPath example: contracts/libraries/logic/GenericLogic.trz
   // libName example: GenericLogic
   return {
     ['__$de8c0cf1a7d7c36c802af9a64fb9d86036$__']: validationLogic.address,
@@ -505,7 +505,7 @@ export const deployDelegationAwareATokenImpl = async (verify: boolean) =>
 export const deployAllMockTokens = async (verify?: boolean) => {
   const tokens: { [symbol: string]: MockContract | MintableERC20 } = {};
 
-  const protoConfigData = getReservesConfigByPool(AavePools.neon);
+  const protoConfigData = getReservesConfigByPool(AavePools.trezoaneon);
 
   for (const tokenSymbol of Object.keys(TokenContractId)) {
     let decimals = '18';

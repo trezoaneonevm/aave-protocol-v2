@@ -54,7 +54,7 @@ export enum AavePools {
   proto = 'proto',
   matic = 'matic',
   amm = 'amm',
-  neon = 'neon',
+  trezoaneon = 'trezoaneon',
   avalanche = 'avalanche',
 }
 
@@ -468,7 +468,7 @@ export interface iAvalancheParamsPerNetwork<T> {
 
 export interface iParamsPerPool<T> {
   [AavePools.proto]: T;
-  [AavePools.neon]: T;
+  [AavePools.trezoaneon]: T;
   [AavePools.matic]: T;
   [AavePools.amm]: T;
   [AavePools.avalanche]: T;

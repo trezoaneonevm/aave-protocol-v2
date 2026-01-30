@@ -198,7 +198,7 @@ export const getOptionalParamAddressPerNetwork = (
 };
 
 export const getParamPerPool = <T>(
-  { proto, amm, matic, neon, avalanche }: iParamsPerPool<T>,
+  { proto, amm, matic, trezoaneon, avalanche }: iParamsPerPool<T>,
   pool: AavePools
 ) => {
   switch (pool) {
@@ -210,8 +210,8 @@ export const getParamPerPool = <T>(
       return matic;
     case AavePools.avalanche:
       return avalanche;
-    case AavePools.neon:
-      return neon;
+    case AavePools.trezoaneon:
+      return trezoaneon;
     default:
       return proto;
   }

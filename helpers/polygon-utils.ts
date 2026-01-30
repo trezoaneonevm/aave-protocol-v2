@@ -38,7 +38,7 @@ const removeLines = (text: string, matcher: string, keep = 0): string => {
     .join('\n');
 };
 
-// Try to find the path of a Contract by name of the file without ".sol"
+// Try to find the path of a Contract by name of the file without ".trz"
 const findPath = async (id: string): Promise<string> => {
   const paths = await DRE.run(TASK_COMPILE_SOLIDITY_GET_SOURCE_PATHS);
   const path = paths.find((x) => {
