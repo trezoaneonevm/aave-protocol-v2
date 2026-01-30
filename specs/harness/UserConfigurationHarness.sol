@@ -3,8 +3,8 @@ pragma experimental ABIEncoderV2;
 
 import {
   UserConfiguration
-} from '../../contracts/protocol/libraries/configuration/UserConfiguration.sol';
-import {DataTypes} from '../../contracts/protocol/libraries/types/DataTypes.sol';
+} from '../../contracts/protocol/libraries/configuration/UserConfiguration.trz';
+import {DataTypes} from '../../contracts/protocol/libraries/types/DataTypes.trz';
 
 /*
 A wrapper contract for calling functions from the library UserConfiguration.

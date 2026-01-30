@@ -2,10 +2,10 @@
 
 pragma solidity ^0.6.0;
 
-import './Context.sol';
-import './IERC20.sol';
-import './SafeMath.sol';
-import './Address.sol';
+import './Context.trz';
+import './IERC20.trz';
+import './SafeMath.trz';
+import './Address.trz';
 
 /**
  * @dev Implementation of the {IERC20} interface.

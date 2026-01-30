@@ -2,10 +2,10 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {BaseUniswapAdapter} from './BaseUniswapAdapter.sol';
-import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.sol';
-import {IUniswapV2Router02} from '../interfaces/IUniswapV2Router02.sol';
-import {IERC20} from '../dependencies/openzeppelin/contracts/IERC20.sol';
+import {BaseUniswapAdapter} from './BaseUniswapAdapter.trz';
+import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.trz';
+import {IUniswapV2Router02} from '../interfaces/IUniswapV2Router02.trz';
+import {IERC20} from '../dependencies/openzeppelin/contracts/IERC20.trz';
 
 /**
  * @title UniswapLiquiditySwapAdapter

@@ -1,15 +1,15 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.sol';
-import {SafeERC20} from '../../dependencies/openzeppelin/contracts/SafeERC20.sol';
-import {ILendingPool} from '../../interfaces/ILendingPool.sol';
-import {IAToken} from '../../interfaces/IAToken.sol';
-import {WadRayMath} from '../libraries/math/WadRayMath.sol';
-import {Errors} from '../libraries/helpers/Errors.sol';
-import {VersionedInitializable} from '../libraries/aave-upgradeability/VersionedInitializable.sol';
-import {IncentivizedERC20} from './IncentivizedERC20.sol';
-import {IAaveIncentivesController} from '../../interfaces/IAaveIncentivesController.sol';
+import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.trz';
+import {SafeERC20} from '../../dependencies/openzeppelin/contracts/SafeERC20.trz';
+import {ILendingPool} from '../../interfaces/ILendingPool.trz';
+import {IAToken} from '../../interfaces/IAToken.trz';
+import {WadRayMath} from '../libraries/math/WadRayMath.trz';
+import {Errors} from '../libraries/helpers/Errors.trz';
+import {VersionedInitializable} from '../libraries/aave-upgradeability/VersionedInitializable.trz';
+import {IncentivizedERC20} from './IncentivizedERC20.trz';
+import {IAaveIncentivesController} from '../../interfaces/IAaveIncentivesController.trz';
 
 /**
  * @title Aave ERC20 AToken

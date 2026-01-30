@@ -3,18 +3,18 @@ pragma solidity 0.6.12;
 
 pragma experimental ABIEncoderV2;
 
-import {Address} from '../dependencies/openzeppelin/contracts/Address.sol';
-import {IERC20} from '../dependencies/openzeppelin/contracts/IERC20.sol';
+import {Address} from '../dependencies/openzeppelin/contracts/Address.trz';
+import {IERC20} from '../dependencies/openzeppelin/contracts/IERC20.trz';
 
-import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.sol';
-import {ILendingPool} from '../interfaces/ILendingPool.sol';
-import {SafeERC20} from '../dependencies/openzeppelin/contracts/SafeERC20.sol';
-import {ReserveConfiguration} from '../protocol/libraries/configuration/ReserveConfiguration.sol';
-import {DataTypes} from '../protocol/libraries/types/DataTypes.sol';
+import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.trz';
+import {ILendingPool} from '../interfaces/ILendingPool.trz';
+import {SafeERC20} from '../dependencies/openzeppelin/contracts/SafeERC20.trz';
+import {ReserveConfiguration} from '../protocol/libraries/configuration/ReserveConfiguration.trz';
+import {DataTypes} from '../protocol/libraries/types/DataTypes.trz';
 
 /**
  * @title WalletBalanceProvider contract
- * @author Aave, influenced by https://github.com/wbobeirne/eth-balance-checker/blob/master/contracts/BalanceChecker.sol
+ * @author Aave, influenced by https://github.com/wbobeirne/eth-balance-checker/blob/master/contracts/BalanceChecker.trz
  * @notice Implements a logic of getting multiple tokens balance for one user address
  * @dev NOTE: THIS CONTRACT IS NOT USED WITHIN THE AAVE PROTOCOL. It's an accessory contract used to reduce the number of calls
  * towards the blockchain from the Aave backend.

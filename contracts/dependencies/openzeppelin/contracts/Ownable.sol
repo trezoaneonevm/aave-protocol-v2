@@ -2,7 +2,7 @@
 
 pragma solidity ^0.6.0;
 
-import './Context.sol';
+import './Context.trz';
 
 /**
  * @dev Contract module which provides a basic access control mechanism, where

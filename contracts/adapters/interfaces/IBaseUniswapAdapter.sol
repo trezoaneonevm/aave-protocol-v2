@@ -2,8 +2,8 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {IPriceOracleGetter} from '../../interfaces/IPriceOracleGetter.sol';
-import {IUniswapV2Router02} from '../../interfaces/IUniswapV2Router02.sol';
+import {IPriceOracleGetter} from '../../interfaces/IPriceOracleGetter.trz';
+import {IUniswapV2Router02} from '../../interfaces/IUniswapV2Router02.trz';
 
 interface IBaseUniswapAdapter {
   event Swapped(address fromAsset, address toAsset, uint256 fromAmount, uint256 receivedAmount);

@@ -1,6 +1,6 @@
 pragma solidity 0.6.12;
 
-import {IProxyOracle} from './interfaces/IProxyOracle.sol';
+import {IProxyOracle} from './interfaces/IProxyOracle.trz';
 
 contract ProxyOracle {
   IProxyOracle Oracle;

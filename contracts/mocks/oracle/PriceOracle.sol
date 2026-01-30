@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import {IPriceOracle} from '../../interfaces/IPriceOracle.sol';
+import {IPriceOracle} from '../../interfaces/IPriceOracle.trz';
 
 contract PriceOracle is IPriceOracle {
   mapping(address => uint256) prices;

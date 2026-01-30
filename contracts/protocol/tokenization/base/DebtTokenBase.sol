@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import {ILendingPool} from '../../../interfaces/ILendingPool.sol';
-import {ICreditDelegationToken} from '../../../interfaces/ICreditDelegationToken.sol';
+import {ILendingPool} from '../../../interfaces/ILendingPool.trz';
+import {ICreditDelegationToken} from '../../../interfaces/ICreditDelegationToken.trz';
 import {
   VersionedInitializable
-} from '../../libraries/aave-upgradeability/VersionedInitializable.sol';
-import {IncentivizedERC20} from '../IncentivizedERC20.sol';
-import {Errors} from '../../libraries/helpers/Errors.sol';
+} from '../../libraries/aave-upgradeability/VersionedInitializable.trz';
+import {IncentivizedERC20} from '../IncentivizedERC20.trz';
+import {Errors} from '../../libraries/helpers/Errors.trz';
 
 /**
  * @title DebtTokenBase

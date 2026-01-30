@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import {ILendingPool} from '../../interfaces/ILendingPool.sol';
-import {IDelegationToken} from '../../interfaces/IDelegationToken.sol';
-import {Errors} from '../libraries/helpers/Errors.sol';
-import {AToken} from './AToken.sol';
+import {ILendingPool} from '../../interfaces/ILendingPool.trz';
+import {IDelegationToken} from '../../interfaces/IDelegationToken.trz';
+import {Errors} from '../libraries/helpers/Errors.trz';
+import {AToken} from './AToken.trz';
 
 /**
  * @title Aave AToken enabled to delegate voting power of the underlying asset to a different address

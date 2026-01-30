@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import {SafeMath} from '../../dependencies/openzeppelin/contracts/SafeMath.sol';
-import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.sol';
+import {SafeMath} from '../../dependencies/openzeppelin/contracts/SafeMath.trz';
+import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.trz';
 
-import {FlashLoanReceiverBase} from '../../flashloan/base/FlashLoanReceiverBase.sol';
-import {MintableERC20} from '../tokens/MintableERC20.sol';
-import {SafeERC20} from '../../dependencies/openzeppelin/contracts/SafeERC20.sol';
-import {ILendingPoolAddressesProvider} from '../../interfaces/ILendingPoolAddressesProvider.sol';
+import {FlashLoanReceiverBase} from '../../flashloan/base/FlashLoanReceiverBase.trz';
+import {MintableERC20} from '../tokens/MintableERC20.trz';
+import {SafeERC20} from '../../dependencies/openzeppelin/contracts/SafeERC20.trz';
+import {ILendingPoolAddressesProvider} from '../../interfaces/ILendingPoolAddressesProvider.trz';
 
 contract MockFlashLoanReceiver is FlashLoanReceiverBase {
   using SafeERC20 for IERC20;

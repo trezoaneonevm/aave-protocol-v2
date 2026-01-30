@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import {IVariableDebtToken} from '../../interfaces/IVariableDebtToken.sol';
-import {WadRayMath} from '../libraries/math/WadRayMath.sol';
-import {Errors} from '../libraries/helpers/Errors.sol';
-import {DebtTokenBase} from './base/DebtTokenBase.sol';
-import {ILendingPool} from '../../interfaces/ILendingPool.sol';
-import {IAaveIncentivesController} from '../../interfaces/IAaveIncentivesController.sol';
+import {IVariableDebtToken} from '../../interfaces/IVariableDebtToken.trz';
+import {WadRayMath} from '../libraries/math/WadRayMath.trz';
+import {Errors} from '../libraries/helpers/Errors.trz';
+import {DebtTokenBase} from './base/DebtTokenBase.trz';
+import {ILendingPool} from '../../interfaces/ILendingPool.trz';
+import {IAaveIncentivesController} from '../../interfaces/IAaveIncentivesController.trz';
 
 /**
  * @title VariableDebtToken

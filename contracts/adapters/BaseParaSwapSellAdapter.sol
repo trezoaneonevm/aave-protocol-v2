@@ -2,12 +2,12 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {BaseParaSwapAdapter} from './BaseParaSwapAdapter.sol';
-import {PercentageMath} from '../protocol/libraries/math/PercentageMath.sol';
-import {IParaSwapAugustus} from '../interfaces/IParaSwapAugustus.sol';
-import {IParaSwapAugustusRegistry} from '../interfaces/IParaSwapAugustusRegistry.sol';
-import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.sol';
-import {IERC20Detailed} from '../dependencies/openzeppelin/contracts/IERC20Detailed.sol';
+import {BaseParaSwapAdapter} from './BaseParaSwapAdapter.trz';
+import {PercentageMath} from '../protocol/libraries/math/PercentageMath.trz';
+import {IParaSwapAugustus} from '../interfaces/IParaSwapAugustus.trz';
+import {IParaSwapAugustusRegistry} from '../interfaces/IParaSwapAugustusRegistry.trz';
+import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.trz';
+import {IERC20Detailed} from '../dependencies/openzeppelin/contracts/IERC20Detailed.trz';
 
 /**
  * @title BaseParaSwapSellAdapter

@@ -2,19 +2,19 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {SafeMath} from '../../../dependencies/openzeppelin/contracts/SafeMath.sol';
-import {IERC20} from '../../../dependencies/openzeppelin/contracts/IERC20.sol';
-import {ReserveLogic} from './ReserveLogic.sol';
-import {GenericLogic} from './GenericLogic.sol';
-import {WadRayMath} from '../math/WadRayMath.sol';
-import {PercentageMath} from '../math/PercentageMath.sol';
-import {SafeERC20} from '../../../dependencies/openzeppelin/contracts/SafeERC20.sol';
-import {ReserveConfiguration} from '../configuration/ReserveConfiguration.sol';
-import {UserConfiguration} from '../configuration/UserConfiguration.sol';
-import {Errors} from '../helpers/Errors.sol';
-import {Helpers} from '../helpers/Helpers.sol';
-import {IReserveInterestRateStrategy} from '../../../interfaces/IReserveInterestRateStrategy.sol';
-import {DataTypes} from '../types/DataTypes.sol';
+import {SafeMath} from '../../../dependencies/openzeppelin/contracts/SafeMath.trz';
+import {IERC20} from '../../../dependencies/openzeppelin/contracts/IERC20.trz';
+import {ReserveLogic} from './ReserveLogic.trz';
+import {GenericLogic} from './GenericLogic.trz';
+import {WadRayMath} from '../math/WadRayMath.trz';
+import {PercentageMath} from '../math/PercentageMath.trz';
+import {SafeERC20} from '../../../dependencies/openzeppelin/contracts/SafeERC20.trz';
+import {ReserveConfiguration} from '../configuration/ReserveConfiguration.trz';
+import {UserConfiguration} from '../configuration/UserConfiguration.trz';
+import {Errors} from '../helpers/Errors.trz';
+import {Helpers} from '../helpers/Helpers.trz';
+import {IReserveInterestRateStrategy} from '../../../interfaces/IReserveInterestRateStrategy.trz';
+import {DataTypes} from '../types/DataTypes.trz';
 
 /**
  * @title ReserveLogic library

@@ -2,21 +2,21 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {IERC20Detailed} from '../dependencies/openzeppelin/contracts/IERC20Detailed.sol';
-import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.sol';
-import {IUiPoolDataProviderV3} from './interfaces/IUiPoolDataProviderV3.sol';
-import {ILendingPool} from '../interfaces/ILendingPool.sol';
-import {IAaveOracle} from './interfaces/IAaveOracle.sol';
-import {IAToken} from '../interfaces/IAToken.sol';
-import {IVariableDebtToken} from '../interfaces/IVariableDebtToken.sol';
-import {IStableDebtToken} from '../interfaces/IStableDebtToken.sol';
-import {WadRayMath} from '../protocol/libraries/math/WadRayMath.sol';
-import {ReserveConfiguration} from '../protocol/libraries/configuration/ReserveConfiguration.sol';
-import {UserConfiguration} from '../protocol/libraries/configuration/UserConfiguration.sol';
-import {DataTypes} from '../protocol/libraries/types/DataTypes.sol';
-import {IChainlinkAggregator} from '../interfaces/IChainlinkAggregator.sol';
-import {DefaultReserveInterestRateStrategy} from '../protocol/lendingpool/DefaultReserveInterestRateStrategy.sol';
-import {IERC20DetailedBytes} from './interfaces/IERC20DetailedBytes.sol';
+import {IERC20Detailed} from '../dependencies/openzeppelin/contracts/IERC20Detailed.trz';
+import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.trz';
+import {IUiPoolDataProviderV3} from './interfaces/IUiPoolDataProviderV3.trz';
+import {ILendingPool} from '../interfaces/ILendingPool.trz';
+import {IAaveOracle} from './interfaces/IAaveOracle.trz';
+import {IAToken} from '../interfaces/IAToken.trz';
+import {IVariableDebtToken} from '../interfaces/IVariableDebtToken.trz';
+import {IStableDebtToken} from '../interfaces/IStableDebtToken.trz';
+import {WadRayMath} from '../protocol/libraries/math/WadRayMath.trz';
+import {ReserveConfiguration} from '../protocol/libraries/configuration/ReserveConfiguration.trz';
+import {UserConfiguration} from '../protocol/libraries/configuration/UserConfiguration.trz';
+import {DataTypes} from '../protocol/libraries/types/DataTypes.trz';
+import {IChainlinkAggregator} from '../interfaces/IChainlinkAggregator.trz';
+import {DefaultReserveInterestRateStrategy} from '../protocol/lendingpool/DefaultReserveInterestRateStrategy.trz';
+import {IERC20DetailedBytes} from './interfaces/IERC20DetailedBytes.trz';
 
 contract UiPoolDataProviderV2V3 is IUiPoolDataProviderV3 {
   using WadRayMath for uint256;

@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import {Ownable} from '../../dependencies/openzeppelin/contracts/Ownable.sol';
+import {Ownable} from '../../dependencies/openzeppelin/contracts/Ownable.trz';
 import {
   ILendingPoolAddressesProviderRegistry
-} from '../../interfaces/ILendingPoolAddressesProviderRegistry.sol';
-import {Errors} from '../libraries/helpers/Errors.sol';
+} from '../../interfaces/ILendingPoolAddressesProviderRegistry.trz';
+import {Errors} from '../libraries/helpers/Errors.trz';
 
 /**
  * @title LendingPoolAddressesProviderRegistry contract

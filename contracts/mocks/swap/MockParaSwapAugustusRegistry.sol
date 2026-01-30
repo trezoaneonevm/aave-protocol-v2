@@ -2,7 +2,7 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {IParaSwapAugustusRegistry} from '../../interfaces/IParaSwapAugustusRegistry.sol';
+import {IParaSwapAugustusRegistry} from '../../interfaces/IParaSwapAugustusRegistry.trz';
 
 contract MockParaSwapAugustusRegistry is IParaSwapAugustusRegistry {
   address immutable AUGUSTUS;

@@ -2,19 +2,19 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {PercentageMath} from '../protocol/libraries/math/PercentageMath.sol';
-import {SafeMath} from '../dependencies/openzeppelin/contracts/SafeMath.sol';
-import {IERC20} from '../dependencies/openzeppelin/contracts/IERC20.sol';
-import {IERC20Detailed} from '../dependencies/openzeppelin/contracts/IERC20Detailed.sol';
-import {SafeERC20} from '../dependencies/openzeppelin/contracts/SafeERC20.sol';
-import {Ownable} from '../dependencies/openzeppelin/contracts/Ownable.sol';
-import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.sol';
-import {DataTypes} from '../protocol/libraries/types/DataTypes.sol';
-import {IUniswapV2Router02} from '../interfaces/IUniswapV2Router02.sol';
-import {IPriceOracleGetter} from '../interfaces/IPriceOracleGetter.sol';
-import {IERC20WithPermit} from '../interfaces/IERC20WithPermit.sol';
-import {FlashLoanReceiverBase} from '../flashloan/base/FlashLoanReceiverBase.sol';
-import {IBaseUniswapAdapter} from './interfaces/IBaseUniswapAdapter.sol';
+import {PercentageMath} from '../protocol/libraries/math/PercentageMath.trz';
+import {SafeMath} from '../dependencies/openzeppelin/contracts/SafeMath.trz';
+import {IERC20} from '../dependencies/openzeppelin/contracts/IERC20.trz';
+import {IERC20Detailed} from '../dependencies/openzeppelin/contracts/IERC20Detailed.trz';
+import {SafeERC20} from '../dependencies/openzeppelin/contracts/SafeERC20.trz';
+import {Ownable} from '../dependencies/openzeppelin/contracts/Ownable.trz';
+import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.trz';
+import {DataTypes} from '../protocol/libraries/types/DataTypes.trz';
+import {IUniswapV2Router02} from '../interfaces/IUniswapV2Router02.trz';
+import {IPriceOracleGetter} from '../interfaces/IPriceOracleGetter.trz';
+import {IERC20WithPermit} from '../interfaces/IERC20WithPermit.trz';
+import {FlashLoanReceiverBase} from '../flashloan/base/FlashLoanReceiverBase.trz';
+import {IBaseUniswapAdapter} from './interfaces/IBaseUniswapAdapter.trz';
 
 /**
  * @title BaseUniswapAdapter

@@ -2,8 +2,8 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {Ownable} from '../../dependencies/openzeppelin/contracts/Ownable.sol';
-import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.sol';
+import {Ownable} from '../../dependencies/openzeppelin/contracts/Ownable.trz';
+import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.trz';
 
 contract MockParaSwapTokenTransferProxy is Ownable {
   function transferFrom(

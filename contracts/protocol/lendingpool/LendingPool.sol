@@ -2,29 +2,29 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {SafeMath} from '../../dependencies/openzeppelin/contracts/SafeMath.sol';
-import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.sol';
-import {SafeERC20} from '../../dependencies/openzeppelin/contracts/SafeERC20.sol';
-import {Address} from '../../dependencies/openzeppelin/contracts/Address.sol';
-import {ILendingPoolAddressesProvider} from '../../interfaces/ILendingPoolAddressesProvider.sol';
-import {IAToken} from '../../interfaces/IAToken.sol';
-import {IVariableDebtToken} from '../../interfaces/IVariableDebtToken.sol';
-import {IFlashLoanReceiver} from '../../flashloan/interfaces/IFlashLoanReceiver.sol';
-import {IPriceOracleGetter} from '../../interfaces/IPriceOracleGetter.sol';
-import {IStableDebtToken} from '../../interfaces/IStableDebtToken.sol';
-import {ILendingPool} from '../../interfaces/ILendingPool.sol';
-import {VersionedInitializable} from '../libraries/aave-upgradeability/VersionedInitializable.sol';
-import {Helpers} from '../libraries/helpers/Helpers.sol';
-import {Errors} from '../libraries/helpers/Errors.sol';
-import {WadRayMath} from '../libraries/math/WadRayMath.sol';
-import {PercentageMath} from '../libraries/math/PercentageMath.sol';
-import {ReserveLogic} from '../libraries/logic/ReserveLogic.sol';
-import {GenericLogic} from '../libraries/logic/GenericLogic.sol';
-import {ValidationLogic} from '../libraries/logic/ValidationLogic.sol';
-import {ReserveConfiguration} from '../libraries/configuration/ReserveConfiguration.sol';
-import {UserConfiguration} from '../libraries/configuration/UserConfiguration.sol';
-import {DataTypes} from '../libraries/types/DataTypes.sol';
-import {LendingPoolStorage} from './LendingPoolStorage.sol';
+import {SafeMath} from '../../dependencies/openzeppelin/contracts/SafeMath.trz';
+import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.trz';
+import {SafeERC20} from '../../dependencies/openzeppelin/contracts/SafeERC20.trz';
+import {Address} from '../../dependencies/openzeppelin/contracts/Address.trz';
+import {ILendingPoolAddressesProvider} from '../../interfaces/ILendingPoolAddressesProvider.trz';
+import {IAToken} from '../../interfaces/IAToken.trz';
+import {IVariableDebtToken} from '../../interfaces/IVariableDebtToken.trz';
+import {IFlashLoanReceiver} from '../../flashloan/interfaces/IFlashLoanReceiver.trz';
+import {IPriceOracleGetter} from '../../interfaces/IPriceOracleGetter.trz';
+import {IStableDebtToken} from '../../interfaces/IStableDebtToken.trz';
+import {ILendingPool} from '../../interfaces/ILendingPool.trz';
+import {VersionedInitializable} from '../libraries/aave-upgradeability/VersionedInitializable.trz';
+import {Helpers} from '../libraries/helpers/Helpers.trz';
+import {Errors} from '../libraries/helpers/Errors.trz';
+import {WadRayMath} from '../libraries/math/WadRayMath.trz';
+import {PercentageMath} from '../libraries/math/PercentageMath.trz';
+import {ReserveLogic} from '../libraries/logic/ReserveLogic.trz';
+import {GenericLogic} from '../libraries/logic/GenericLogic.trz';
+import {ValidationLogic} from '../libraries/logic/ValidationLogic.trz';
+import {ReserveConfiguration} from '../libraries/configuration/ReserveConfiguration.trz';
+import {UserConfiguration} from '../libraries/configuration/UserConfiguration.trz';
+import {DataTypes} from '../libraries/types/DataTypes.trz';
+import {LendingPoolStorage} from './LendingPoolStorage.trz';
 
 /**
  * @title LendingPool contract

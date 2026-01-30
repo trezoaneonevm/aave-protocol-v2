@@ -1,19 +1,19 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import {SafeMath} from '../../../dependencies/openzeppelin/contracts/SafeMath.sol';
-import {IERC20} from '../../../dependencies/openzeppelin/contracts/IERC20.sol';
-import {SafeERC20} from '../../../dependencies/openzeppelin/contracts/SafeERC20.sol';
-import {IAToken} from '../../../interfaces/IAToken.sol';
-import {IStableDebtToken} from '../../../interfaces/IStableDebtToken.sol';
-import {IVariableDebtToken} from '../../../interfaces/IVariableDebtToken.sol';
-import {IReserveInterestRateStrategy} from '../../../interfaces/IReserveInterestRateStrategy.sol';
-import {ReserveConfiguration} from '../configuration/ReserveConfiguration.sol';
-import {MathUtils} from '../math/MathUtils.sol';
-import {WadRayMath} from '../math/WadRayMath.sol';
-import {PercentageMath} from '../math/PercentageMath.sol';
-import {Errors} from '../helpers/Errors.sol';
-import {DataTypes} from '../types/DataTypes.sol';
+import {SafeMath} from '../../../dependencies/openzeppelin/contracts/SafeMath.trz';
+import {IERC20} from '../../../dependencies/openzeppelin/contracts/IERC20.trz';
+import {SafeERC20} from '../../../dependencies/openzeppelin/contracts/SafeERC20.trz';
+import {IAToken} from '../../../interfaces/IAToken.trz';
+import {IStableDebtToken} from '../../../interfaces/IStableDebtToken.trz';
+import {IVariableDebtToken} from '../../../interfaces/IVariableDebtToken.trz';
+import {IReserveInterestRateStrategy} from '../../../interfaces/IReserveInterestRateStrategy.trz';
+import {ReserveConfiguration} from '../configuration/ReserveConfiguration.trz';
+import {MathUtils} from '../math/MathUtils.trz';
+import {WadRayMath} from '../math/WadRayMath.trz';
+import {PercentageMath} from '../math/PercentageMath.trz';
+import {Errors} from '../helpers/Errors.trz';
+import {DataTypes} from '../types/DataTypes.trz';
 
 /**
  * @title ReserveLogic library

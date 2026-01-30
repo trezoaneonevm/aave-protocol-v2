@@ -2,22 +2,22 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {SafeMath} from '../../dependencies/openzeppelin/contracts/SafeMath.sol';
-import {VersionedInitializable} from '../libraries/aave-upgradeability/VersionedInitializable.sol';
+import {SafeMath} from '../../dependencies/openzeppelin/contracts/SafeMath.trz';
+import {VersionedInitializable} from '../libraries/aave-upgradeability/VersionedInitializable.trz';
 import {
   InitializableImmutableAdminUpgradeabilityProxy
-} from '../libraries/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol';
-import {ReserveConfiguration} from '../libraries/configuration/ReserveConfiguration.sol';
-import {ILendingPoolAddressesProvider} from '../../interfaces/ILendingPoolAddressesProvider.sol';
-import {ILendingPool} from '../../interfaces/ILendingPool.sol';
-import {IERC20Detailed} from '../../dependencies/openzeppelin/contracts/IERC20Detailed.sol';
-import {Errors} from '../libraries/helpers/Errors.sol';
-import {PercentageMath} from '../libraries/math/PercentageMath.sol';
-import {DataTypes} from '../libraries/types/DataTypes.sol';
-import {IInitializableDebtToken} from '../../interfaces/IInitializableDebtToken.sol';
-import {IInitializableAToken} from '../../interfaces/IInitializableAToken.sol';
-import {IAaveIncentivesController} from '../../interfaces/IAaveIncentivesController.sol';
-import {ILendingPoolConfigurator} from '../../interfaces/ILendingPoolConfigurator.sol';
+} from '../libraries/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.trz';
+import {ReserveConfiguration} from '../libraries/configuration/ReserveConfiguration.trz';
+import {ILendingPoolAddressesProvider} from '../../interfaces/ILendingPoolAddressesProvider.trz';
+import {ILendingPool} from '../../interfaces/ILendingPool.trz';
+import {IERC20Detailed} from '../../dependencies/openzeppelin/contracts/IERC20Detailed.trz';
+import {Errors} from '../libraries/helpers/Errors.trz';
+import {PercentageMath} from '../libraries/math/PercentageMath.trz';
+import {DataTypes} from '../libraries/types/DataTypes.trz';
+import {IInitializableDebtToken} from '../../interfaces/IInitializableDebtToken.trz';
+import {IInitializableAToken} from '../../interfaces/IInitializableAToken.trz';
+import {IAaveIncentivesController} from '../../interfaces/IAaveIncentivesController.trz';
+import {ILendingPoolConfigurator} from '../../interfaces/ILendingPoolConfigurator.trz';
 
 /**
  * @title LendingPoolConfigurator contract

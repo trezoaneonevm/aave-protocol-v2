@@ -2,15 +2,15 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {SafeMath} from '../../../dependencies/openzeppelin/contracts/SafeMath.sol';
-import {IERC20} from '../../../dependencies/openzeppelin/contracts/IERC20.sol';
-import {ReserveLogic} from './ReserveLogic.sol';
-import {ReserveConfiguration} from '../configuration/ReserveConfiguration.sol';
-import {UserConfiguration} from '../configuration/UserConfiguration.sol';
-import {WadRayMath} from '../math/WadRayMath.sol';
-import {PercentageMath} from '../math/PercentageMath.sol';
-import {IPriceOracleGetter} from '../../../interfaces/IPriceOracleGetter.sol';
-import {DataTypes} from '../types/DataTypes.sol';
+import {SafeMath} from '../../../dependencies/openzeppelin/contracts/SafeMath.trz';
+import {IERC20} from '../../../dependencies/openzeppelin/contracts/IERC20.trz';
+import {ReserveLogic} from './ReserveLogic.trz';
+import {ReserveConfiguration} from '../configuration/ReserveConfiguration.trz';
+import {UserConfiguration} from '../configuration/UserConfiguration.trz';
+import {WadRayMath} from '../math/WadRayMath.trz';
+import {PercentageMath} from '../math/PercentageMath.trz';
+import {IPriceOracleGetter} from '../../../interfaces/IPriceOracleGetter.trz';
+import {DataTypes} from '../types/DataTypes.trz';
 
 /**
  * @title GenericLogic library

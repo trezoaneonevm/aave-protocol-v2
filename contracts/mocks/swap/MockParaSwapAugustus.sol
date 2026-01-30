@@ -2,10 +2,10 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {IParaSwapAugustus} from '../../interfaces/IParaSwapAugustus.sol';
-import {MockParaSwapTokenTransferProxy} from './MockParaSwapTokenTransferProxy.sol';
-import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.sol';
-import {MintableERC20} from '../tokens/MintableERC20.sol';
+import {IParaSwapAugustus} from '../../interfaces/IParaSwapAugustus.trz';
+import {MockParaSwapTokenTransferProxy} from './MockParaSwapTokenTransferProxy.trz';
+import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.trz';
+import {MintableERC20} from '../tokens/MintableERC20.trz';
 
 contract MockParaSwapAugustus is IParaSwapAugustus {
   MockParaSwapTokenTransferProxy immutable TOKEN_TRANSFER_PROXY;

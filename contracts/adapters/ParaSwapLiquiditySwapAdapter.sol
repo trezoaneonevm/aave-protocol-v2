@@ -2,13 +2,13 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {BaseParaSwapSellAdapter} from './BaseParaSwapSellAdapter.sol';
-import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.sol';
-import {IParaSwapAugustusRegistry} from '../interfaces/IParaSwapAugustusRegistry.sol';
-import {IERC20Detailed} from '../dependencies/openzeppelin/contracts/IERC20Detailed.sol';
-import {IERC20WithPermit} from '../interfaces/IERC20WithPermit.sol';
-import {IParaSwapAugustus} from '../interfaces/IParaSwapAugustus.sol';
-import {ReentrancyGuard} from '../dependencies/openzeppelin/contracts/ReentrancyGuard.sol';
+import {BaseParaSwapSellAdapter} from './BaseParaSwapSellAdapter.trz';
+import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.trz';
+import {IParaSwapAugustusRegistry} from '../interfaces/IParaSwapAugustusRegistry.trz';
+import {IERC20Detailed} from '../dependencies/openzeppelin/contracts/IERC20Detailed.trz';
+import {IERC20WithPermit} from '../interfaces/IERC20WithPermit.trz';
+import {IParaSwapAugustus} from '../interfaces/IParaSwapAugustus.trz';
+import {ReentrancyGuard} from '../dependencies/openzeppelin/contracts/ReentrancyGuard.trz';
 
 /**
  * @title ParaSwapLiquiditySwapAdapter

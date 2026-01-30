@@ -1,12 +1,12 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {ILendingPool} from '../../contracts/interfaces/ILendingPool.sol';
-import {LendingPool} from '../../contracts/protocol/lendingpool/LendingPool.sol';
+import {ILendingPool} from '../../contracts/interfaces/ILendingPool.trz';
+import {LendingPool} from '../../contracts/protocol/lendingpool/LendingPool.trz';
 import {
   ILendingPoolAddressesProvider
-} from '../../contracts/interfaces/ILendingPoolAddressesProvider.sol';
-import {DataTypes} from '../../contracts/protocol/libraries/types/DataTypes.sol';
+} from '../../contracts/interfaces/ILendingPoolAddressesProvider.trz';
+import {DataTypes} from '../../contracts/protocol/libraries/types/DataTypes.trz';
 
 /*
 Certora: Harness that delegates calls to the original LendingPool.

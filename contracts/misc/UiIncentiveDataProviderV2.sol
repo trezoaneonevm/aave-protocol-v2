@@ -2,16 +2,16 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.sol';
-import {IAaveIncentivesController} from '../interfaces/IAaveIncentivesController.sol';
-import {IUiIncentiveDataProviderV2} from './interfaces/IUiIncentiveDataProviderV2.sol';
-import {ILendingPool} from '../interfaces/ILendingPool.sol';
-import {IAToken} from '../interfaces/IAToken.sol';
-import {IVariableDebtToken} from '../interfaces/IVariableDebtToken.sol';
-import {IStableDebtToken} from '../interfaces/IStableDebtToken.sol';
-import {UserConfiguration} from '../protocol/libraries/configuration/UserConfiguration.sol';
-import {DataTypes} from '../protocol/libraries/types/DataTypes.sol';
-import {IERC20Detailed} from '../dependencies/openzeppelin/contracts/IERC20Detailed.sol';
+import {ILendingPoolAddressesProvider} from '../interfaces/ILendingPoolAddressesProvider.trz';
+import {IAaveIncentivesController} from '../interfaces/IAaveIncentivesController.trz';
+import {IUiIncentiveDataProviderV2} from './interfaces/IUiIncentiveDataProviderV2.trz';
+import {ILendingPool} from '../interfaces/ILendingPool.trz';
+import {IAToken} from '../interfaces/IAToken.trz';
+import {IVariableDebtToken} from '../interfaces/IVariableDebtToken.trz';
+import {IStableDebtToken} from '../interfaces/IStableDebtToken.trz';
+import {UserConfiguration} from '../protocol/libraries/configuration/UserConfiguration.trz';
+import {DataTypes} from '../protocol/libraries/types/DataTypes.trz';
+import {IERC20Detailed} from '../dependencies/openzeppelin/contracts/IERC20Detailed.trz';
 
 contract UiIncentiveDataProviderV2 is IUiIncentiveDataProviderV2 {
   using UserConfiguration for DataTypes.UserConfigurationMap;

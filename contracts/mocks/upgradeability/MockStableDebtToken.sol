@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import {StableDebtToken} from '../../protocol/tokenization/StableDebtToken.sol';
+import {StableDebtToken} from '../../protocol/tokenization/StableDebtToken.trz';
 
 contract MockStableDebtToken is StableDebtToken {
   function getRevision() internal pure override returns (uint256) {

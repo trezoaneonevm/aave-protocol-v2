@@ -2,17 +2,17 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import {LendingPool} from '../protocol/lendingpool/LendingPool.sol';
+import {LendingPool} from '../protocol/lendingpool/LendingPool.trz';
 import {
   LendingPoolAddressesProvider
-} from '../protocol/configuration/LendingPoolAddressesProvider.sol';
-import {LendingPoolConfigurator} from '../protocol/lendingpool/LendingPoolConfigurator.sol';
-import {AToken} from '../protocol/tokenization/AToken.sol';
+} from '../protocol/configuration/LendingPoolAddressesProvider.trz';
+import {LendingPoolConfigurator} from '../protocol/lendingpool/LendingPoolConfigurator.trz';
+import {AToken} from '../protocol/tokenization/AToken.trz';
 import {
   DefaultReserveInterestRateStrategy
-} from '../protocol/lendingpool/DefaultReserveInterestRateStrategy.sol';
-import {Ownable} from '../dependencies/openzeppelin/contracts/Ownable.sol';
-import {StringLib} from './StringLib.sol';
+} from '../protocol/lendingpool/DefaultReserveInterestRateStrategy.trz';
+import {Ownable} from '../dependencies/openzeppelin/contracts/Ownable.trz';
+import {StringLib} from './StringLib.trz';
 
 contract ATokensAndRatesHelper is Ownable {
   address payable private pool;

@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import {SafeMath} from '../../dependencies/openzeppelin/contracts/SafeMath.sol';
-import {IReserveInterestRateStrategy} from '../../interfaces/IReserveInterestRateStrategy.sol';
-import {WadRayMath} from '../libraries/math/WadRayMath.sol';
-import {PercentageMath} from '../libraries/math/PercentageMath.sol';
-import {ILendingPoolAddressesProvider} from '../../interfaces/ILendingPoolAddressesProvider.sol';
-import {ILendingRateOracle} from '../../interfaces/ILendingRateOracle.sol';
-import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.sol';
+import {SafeMath} from '../../dependencies/openzeppelin/contracts/SafeMath.trz';
+import {IReserveInterestRateStrategy} from '../../interfaces/IReserveInterestRateStrategy.trz';
+import {WadRayMath} from '../libraries/math/WadRayMath.trz';
+import {PercentageMath} from '../libraries/math/PercentageMath.trz';
+import {ILendingPoolAddressesProvider} from '../../interfaces/ILendingPoolAddressesProvider.trz';
+import {ILendingRateOracle} from '../../interfaces/ILendingRateOracle.trz';
+import {IERC20} from '../../dependencies/openzeppelin/contracts/IERC20.trz';
 
 /**
  * @title DefaultReserveInterestRateStrategy contract

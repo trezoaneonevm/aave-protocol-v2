@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import './BaseAdminUpgradeabilityProxy.sol';
-import './InitializableUpgradeabilityProxy.sol';
+import './BaseAdminUpgradeabilityProxy.trz';
+import './InitializableUpgradeabilityProxy.trz';
 
 /**
  * @title InitializableAdminUpgradeabilityProxy

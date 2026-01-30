@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: agpl-3.0
 pragma solidity 0.6.12;
 
-import {UserConfiguration} from '../libraries/configuration/UserConfiguration.sol';
-import {ReserveConfiguration} from '../libraries/configuration/ReserveConfiguration.sol';
-import {ReserveLogic} from '../libraries/logic/ReserveLogic.sol';
-import {ILendingPoolAddressesProvider} from '../../interfaces/ILendingPoolAddressesProvider.sol';
-import {DataTypes} from '../libraries/types/DataTypes.sol';
+import {UserConfiguration} from '../libraries/configuration/UserConfiguration.trz';
+import {ReserveConfiguration} from '../libraries/configuration/ReserveConfiguration.trz';
+import {ReserveLogic} from '../libraries/logic/ReserveLogic.trz';
+import {ILendingPoolAddressesProvider} from '../../interfaces/ILendingPoolAddressesProvider.trz';
+import {DataTypes} from '../libraries/types/DataTypes.trz';
 
 contract LendingPoolStorage {
   using ReserveLogic for DataTypes.ReserveData;
